@@ -162,6 +162,7 @@ class CustomTextEditState extends State<CustomTextEdit>
       _connection!.show();
     } else {
       final config = TextInputConfiguration(
+        viewId: View.of(context).viewId,
         inputType: widget.inputType,
         enableDeltaModel: !kIsWeb &&
             defaultTargetPlatform == TargetPlatform.linux &&
